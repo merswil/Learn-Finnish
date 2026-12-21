@@ -1,7 +1,10 @@
 **Polku Suomi 4:ään**  
 A self-study platform for learners of Finnish who want to build the language skills needed for **Finnish level B1.1**.  
 The platform is designed for independent learners, regardless of their nationality, first language, or reason for learning Finnish. It provides structured lessons, practical examples, listening and speaking activities, writing tasks, and a 20-day study plan to help learners develop their Finnish step by step.  
-***Important:*** *This platform is an independent learning resource. It is not an official UEF course, placement test, qualification, or guarantee of reaching B1.1. Progress depends on each learner's starting level, study time, practice, and feedback.*  
+
+***Important:*** 
+*This platform is an independent learning resource. It is not an official course, placement test, qualification, or guarantee of reaching B1.1. Progress depends on each learner's starting level, study time, practice, and feedback.*  
+
 **Who is it for?**  
 The platform can be used by:  
 - Learners preparing for Finnish 4 or a similar B1-level course.  
@@ -9,6 +12,7 @@ The platform can be used by:
 - Independent learners who want a structured way to practise Finnish grammar, vocabulary, listening, reading, writing, and speaking.  
 - Anyone who wants to strengthen practical Finnish for everyday, study, or work situations.  
 Learners start at different levels. Use the level check to identify topics that need more practice, and adapt the study plan to your own pace.  
+
 **Learning goals**  
 By working through the platform and practising regularly, learners can develop the ability to:  
 - Understand the main points of clear, everyday Finnish and selected news content.  
@@ -20,6 +24,7 @@ By working through the platform and practising regularly, learners can develop t
 - Use important intermediate Finnish grammar structures more accurately.  
 - Recognise common features of spoken Finnish.  
 These are learning aims, not an automatic outcome. Reaching B1.1 usually requires practice beyond the platform, including regular listening, speaking, reading, and writing.  
+
 **What the platform includes**  
 **1. Level check**  
 A short set of practice questions helps learners review their current knowledge and identify areas to work on. It is a learning activity, not an official proficiency assessment.  
@@ -59,6 +64,7 @@ The platform links to external Finnish-learning and listening resources, includi
 - [Uusi kielemme](https://uusikielemme.fi/ "https://uusikielemme.fi/")  
 - [Easy Finnish on YouTube](https://www.youtube.com/@EasyFinnish "https://www.youtube.com/@EasyFinnish")  
 External resources are provided for additional practice. Their content and availability are managed by their respective providers.  
+
 **How to use the platform**  
 1. Open the platform in a modern web browser.  
 2. Complete the level check to review your current knowledge.  
@@ -102,6 +108,7 @@ http://localhost:8000
    
 ```  
 If you want to publish the platform online, you can host the static files using a service such as GitHub Pages or another static website host.  
+
 **Technology**  
 - HTML  
 - CSS  
@@ -109,6 +116,7 @@ If you want to publish the platform online, you can host the static files using 
 - Web Speech API for browser-based Finnish speech synthesis  
 - `localStorage` for saving study-plan progress in the browser  
 - Google Fonts  
+
 **Notes and limitations**  
 - The platform is an independent study aid, not an official Finnish course or examination.  
 - The level check is for practice and does not certify a learner's Finnish level.  
@@ -117,6 +125,7 @@ If you want to publish the platform online, you can host the static files using 
 - Pronunciation and speech synthesis depend on browser and device support.  
 - Study-plan progress is stored in the browser using `localStorage`. It may not transfer to another browser or device.  
 - The 20-day plan is a suggested schedule, not a promise that every learner will reach B1.1 in 20 days.  
+
 **Contributing**  
 Suggestions that could improve the platform include:  
 - More examples and exercises for each grammar topic.  
