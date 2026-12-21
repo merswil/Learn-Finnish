@@ -1,4 +1,5 @@
-**Polku Suomi 4:ään**  
+**Learn Finnish**  
+Link: https://merswil.github.io/Learn-Finnish/
 A self-study platform for learners of Finnish who want to build the language skills needed for **Finnish level B1.1**.  
 The platform is designed for independent learners, regardless of their nationality, first language, or reason for learning Finnish. It provides structured lessons, practical examples, listening and speaking activities, writing tasks, and a 20-day study plan to help learners develop their Finnish step by step.  
 
@@ -26,8 +27,10 @@ By working through the platform and practising regularly, learners can develop t
 These are learning aims, not an automatic outcome. Reaching B1.1 usually requires practice beyond the platform, including regular listening, speaking, reading, and writing.  
 
 **What the platform includes**  
+
 **1. Level check**  
 A short set of practice questions helps learners review their current knowledge and identify areas to work on. It is a learning activity, not an official proficiency assessment.  
+
 **2. Grammar and language lessons**  
 Lessons cover topics such as:  
 - Verbs and verb forms  
@@ -40,6 +43,7 @@ Lessons cover topics such as:
 - Numbers and dates  
 - Spoken Finnish  
 Each lesson introduces a topic with explanations and examples, followed by opportunities to practise.  
+
 **3. Real-life conversations**  
 Practice dialogues cover familiar situations, including:  
 - Shopping  
@@ -51,11 +55,14 @@ Practice dialogues cover familiar situations, including:
 - Cleaning work  
 - Communicating with a teacher  
 Read and listen to the dialogues, practise both roles aloud, and repeat them until the expressions become more familiar.  
+
 **4. Writing and speaking practice**  
 Writing activities include everyday descriptions, accounts of past events, opinion texts, emails, and short presentations.  
 For writing practice, prepare your own answer before comparing it with a model or asking a language-learning tool, teacher, or proficient speaker for feedback. For speaking practice, choose a prompt and speak about it for approximately one minute. Record yourself when possible and listen for areas to improve.  
+
 **5. Twenty-day study plan**  
 The platform includes a suggested 20-day route through the learning material. Treat it as a guide rather than a deadline. Repeat activities, spend more time on difficult topics, and adjust the schedule to your needs.  
+
 **6. Listening and additional resources**  
 The platform links to external Finnish-learning and listening resources, including:  
 - [Yle Selkouutiset](https://yle.fi/selkouutiset "https://yle.fi/selkouutiset")  
@@ -92,10 +99,13 @@ A balanced study session could look like this:
   
    
 This is only a suggested routine. Shorter daily sessions can also be effective when practised consistently.  
+
 **Running the platform**  
 The platform is a static website built with HTML, CSS, and JavaScript.  
+
 **Option 1: Open the file directly**  
 Open the main HTML file in a modern web browser.  
+
 **Option 2: Run a local web server**  
 If Python 3 is installed, open a terminal in the project directory and run:  
 ```  
