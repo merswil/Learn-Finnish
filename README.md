@@ -1,5 +1,6 @@
 **Learn Finnish**  
-Link: https://merswil.github.io/Learn-Finnish/
+**Link: https://merswil.github.io/Learn-Finnish/
+
 A self-study platform for learners of Finnish who want to build the language skills needed for **Finnish level B1.1**.  
 The platform is designed for independent learners, regardless of their nationality, first language, or reason for learning Finnish. It provides structured lessons, practical examples, listening and speaking activities, writing tasks, and a 20-day study plan to help learners develop their Finnish step by step.  
 
